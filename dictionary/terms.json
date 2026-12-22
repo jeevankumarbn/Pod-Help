@@ -1,0 +1,969 @@
+[
+  {
+    "term": "Large Language Model (LLM)",
+    "aliases": ["large language model", "large language models", "llm", "llms"],
+    "category": "AI & ML",
+    "meaning": "An AI model trained on massive amounts of text to understand, generate, and reason with human language.",
+    "example": "ChatGPT and Gemini are powered by large language models."
+  },
+  {
+    "term": "Transformer",
+    "aliases": ["transformer", "transformers", "transformer architecture"],
+    "category": "AI & ML",
+    "meaning": "A neural network architecture that uses self-attention to process relationships between all words in a sequence at once.",
+    "example": "Most modern AI text models are built on the Transformer architecture."
+  },
+  {
+    "term": "Attention Mechanism",
+    "aliases": ["attention mechanism", "self-attention", "self attention"],
+    "category": "AI & ML",
+    "meaning": "A technique that lets an AI model weigh which words or parts of an input are most relevant to each other.",
+    "example": "Self-attention helps the model know that 'it' refers to 'the podcast' earlier in the sentence."
+  },
+  {
+    "term": "Hallucination",
+    "aliases": ["hallucination", "hallucinations", "hallucinate", "hallucinating"],
+    "category": "AI & ML",
+    "meaning": "When an AI model confidently generates false, fabricated, or ungrounded information.",
+    "example": "The model cited a paper that doesn't exist—a classic AI hallucination."
+  },
+  {
+    "term": "Retrieval-Augmented Generation (RAG)",
+    "aliases": ["retrieval-augmented generation", "retrieval augmented generation", "rag"],
+    "category": "AI & ML",
+    "meaning": "An AI technique that fetches relevant documents from a database before generating an answer, reducing errors.",
+    "example": "Using RAG lets a chatbot answer questions from your private company docs."
+  },
+  {
+    "term": "Fine-Tuning",
+    "aliases": ["fine-tuning", "fine tuning", "finetuning", "fine-tune"],
+    "category": "AI & ML",
+    "meaning": "Further training a pre-trained AI model on a smaller, specialized dataset to adapt it for a specific task or tone.",
+    "example": "They fine-tuned the model on medical transcripts so it understands clinical jargon."
+  },
+  {
+    "term": "Embedding",
+    "aliases": ["embedding", "embeddings", "vector embedding", "vector embeddings"],
+    "category": "AI & ML",
+    "meaning": "A list of numbers (vector) representing the meaning of text, images, or audio so computers can measure similarity.",
+    "example": "Search engines use embeddings to match queries by meaning rather than exact keywords."
+  },
+  {
+    "term": "Tokenization",
+    "aliases": ["tokenization", "tokenize", "token", "tokens"],
+    "category": "AI & ML",
+    "meaning": "Breaking text down into smaller chunks (words, subwords, or characters) that an AI model can process.",
+    "example": "A typical English word is roughly 1.3 tokens in an LLM."
+  },
+  {
+    "term": "Context Window",
+    "aliases": ["context window", "context length"],
+    "category": "AI & ML",
+    "meaning": "The maximum amount of text (measured in tokens) an AI model can consider at one time in a single prompt and reply.",
+    "example": "A larger context window lets you paste an entire book into the chat."
+  },
+  {
+    "term": "Inference",
+    "aliases": ["inference", "model inference"],
+    "category": "AI & ML",
+    "meaning": "The phase where a trained AI model actually runs on new data to produce a prediction or response.",
+    "example": "Training takes weeks, while inference happens in milliseconds when you ask a question."
+  },
+  {
+    "term": "Quantization",
+    "aliases": ["quantization", "quantized"],
+    "category": "AI & ML",
+    "meaning": "Compressing an AI model by lowering the numerical precision of its weights so it runs faster on smaller hardware.",
+    "example": "4-bit quantization lets a large model run on a laptop instead of a data center."
+  },
+  {
+    "term": "RLHF",
+    "aliases": ["rlhf", "reinforcement learning from human feedback"],
+    "category": "AI & ML",
+    "meaning": "Training an AI model using human preferences and ratings to make its answers more helpful, safe, and aligned.",
+    "example": "RLHF taught the assistant to refuse harmful requests and write clearer replies."
+  },
+  {
+    "term": "Zero-Shot Learning",
+    "aliases": ["zero-shot", "zero shot", "zero-shot learning"],
+    "category": "AI & ML",
+    "meaning": "When an AI performs a task it was never explicitly trained on, using only instructions in the prompt.",
+    "example": "Classifying customer reviews without giving any examples is zero-shot prompting."
+  },
+  {
+    "term": "Few-Shot Prompting",
+    "aliases": ["few-shot", "few shot", "few-shot prompting"],
+    "category": "AI & ML",
+    "meaning": "Giving an AI a handful of input-output examples inside the prompt to guide how it responds.",
+    "example": "Two examples of formatting JSON in the prompt is few-shot prompting."
+  },
+  {
+    "term": "Overfitting",
+    "aliases": ["overfitting", "overfit"],
+    "category": "AI & ML",
+    "meaning": "When a machine learning model memorizes its training data too closely and fails to generalize to new data.",
+    "example": "An overfit stock model scores 99% on past data but loses money in real trading."
+  },
+  {
+    "term": "Gradient Descent",
+    "aliases": ["gradient descent"],
+    "category": "AI & ML",
+    "meaning": "An optimization algorithm that iteratively adjusts a model's parameters to minimize prediction error.",
+    "example": "Like walking downhill in fog by always stepping in the steepest downward direction."
+  },
+  {
+    "term": "Backpropagation",
+    "aliases": ["backpropagation", "backprop"],
+    "category": "AI & ML",
+    "meaning": "The method neural networks use to send error signals backward from the output to update internal weights.",
+    "example": "Backpropagation is the core learning mechanism behind deep neural networks."
+  },
+  {
+    "term": "Diffusion Model",
+    "aliases": ["diffusion model", "diffusion models"],
+    "category": "AI & ML",
+    "meaning": "A generative AI model that creates images or video by starting with random noise and gradually refining it.",
+    "example": "Modern AI image generators use diffusion models to turn text prompts into artwork."
+  },
+  {
+    "term": "Agentic AI",
+    "aliases": ["agentic", "agentic ai", "ai agent", "ai agents"],
+    "category": "AI & ML",
+    "meaning": "AI systems that can autonomously plan steps, use tools, and take actions to achieve a multi-step goal.",
+    "example": "Instead of just answering a question, an agentic workflow books the flight and sends the email."
+  },
+  {
+    "term": "Multimodal",
+    "aliases": ["multimodal", "multi-modal"],
+    "category": "AI & ML",
+    "meaning": "Capable of understanding or generating multiple types of data, such as text, images, audio, and video together.",
+    "example": "A multimodal model can watch a video clip and answer questions about what happened."
+  },
+  {
+    "term": "Synthetic Data",
+    "aliases": ["synthetic data"],
+    "category": "AI & ML",
+    "meaning": "Artificially generated data used to train or test AI models when real-world data is scarce or private.",
+    "example": "Self-driving car teams use synthetic data from simulators for rare crash scenarios."
+  },
+  {
+    "term": "API",
+    "aliases": ["api", "apis", "application programming interface"],
+    "category": "Tech & Engineering",
+    "meaning": "A defined set of rules and endpoints that lets two software programs talk to each other.",
+    "example": "A weather app calls a weather API to fetch today's forecast."
+  },
+  {
+    "term": "Latency",
+    "aliases": ["latency", "low latency", "high latency"],
+    "category": "Tech & Engineering",
+    "meaning": "The delay between sending a request and receiving the first response.",
+    "example": "Gamers want low latency so button presses register instantly."
+  },
+  {
+    "term": "Throughput",
+    "aliases": ["throughput"],
+    "category": "Tech & Engineering",
+    "meaning": "The total volume of data or requests a system can process in a given amount of time.",
+    "example": "Adding more servers increased the API's throughput to 10,000 requests per second."
+  },
+  {
+    "term": "Microservices",
+    "aliases": ["microservice", "microservices"],
+    "category": "Tech & Engineering",
+    "meaning": "An architecture where a large app is split into small, independent services that communicate over a network.",
+    "example": "Billing, search, and notifications each run as separate microservices."
+  },
+  {
+    "term": "Kubernetes",
+    "aliases": ["kubernetes", "k8s"],
+    "category": "Tech & Engineering",
+    "meaning": "An open-source system for automating deployment, scaling, and management of containerized applications.",
+    "example": "Kubernetes automatically restarts a crashed container and scales up during traffic spikes."
+  },
+  {
+    "term": "Technical Debt",
+    "aliases": ["technical debt", "tech debt"],
+    "category": "Tech & Engineering",
+    "meaning": "The future cost of extra rework caused by choosing a quick, messy solution now instead of a cleaner design.",
+    "example": "Rushing the launch created tech debt that slowed down every feature afterward."
+  },
+  {
+    "term": "Idempotency",
+    "aliases": ["idempotency", "idempotent"],
+    "category": "Tech & Engineering",
+    "meaning": "A property where performing the same operation multiple times produces the exact same result as doing it once.",
+    "example": "Idempotent payment APIs ensure a double-clicked 'Pay' button doesn't charge you twice."
+  },
+  {
+    "term": "Race Condition",
+    "aliases": ["race condition", "race conditions"],
+    "category": "Tech & Engineering",
+    "meaning": "A bug that happens when two operations run concurrently and the outcome depends on which finishes first.",
+    "example": "A race condition let two users book the same last concert seat simultaneously."
+  },
+  {
+    "term": "Zero Trust",
+    "aliases": ["zero trust", "zero-trust"],
+    "category": "Tech & Engineering",
+    "meaning": "A security model that assumes no user or device is trustworthy by default and verifies every request.",
+    "example": "Even inside the office network, zero trust requires authentication for each service."
+  },
+  {
+    "term": "Open Source",
+    "aliases": ["open source", "open-source"],
+    "category": "Tech & Engineering",
+    "meaning": "Software whose source code is publicly available for anyone to inspect, modify, and share.",
+    "example": "Linux and Chromium are major open-source projects."
+  },
+  {
+    "term": "SaaS",
+    "aliases": ["saas", "software as a service"],
+    "category": "Tech & Engineering",
+    "meaning": "Software hosted in the cloud and accessed via a subscription instead of being installed locally.",
+    "example": "Slack, Notion, and Figma are popular SaaS products."
+  },
+  {
+    "term": "CI/CD",
+    "aliases": ["ci/cd", "ci cd", "continuous integration", "continuous deployment"],
+    "category": "Tech & Engineering",
+    "meaning": "Automated pipelines that test, build, and deploy code changes whenever developers push updates.",
+    "example": "Our CI/CD pipeline runs all unit tests before merging any pull request."
+  },
+  {
+    "term": "End-to-End Encryption",
+    "aliases": ["end-to-end encryption", "e2ee", "encryption"],
+    "category": "Tech & Engineering",
+    "meaning": "Scrambling data so only the sender and intended recipient can read it—not even the server in the middle.",
+    "example": "Signal uses end-to-end encryption for all messages and calls."
+  },
+  {
+    "term": "Venture Capital",
+    "aliases": ["venture capital", "vc", "vcs"],
+    "category": "Finance & Startups",
+    "meaning": "Funding provided by investors to early-stage, high-growth startups in exchange for equity ownership.",
+    "example": "The AI startup raised $10M in venture capital to hire engineers."
+  },
+  {
+    "term": "Valuation",
+    "aliases": ["valuation", "pre-money valuation", "post-money valuation"],
+    "category": "Finance & Startups",
+    "meaning": "The estimated total financial worth of a company.",
+    "example": "Raising $2M for 10% of the company implies a $20M post-money valuation."
+  },
+  {
+    "term": "Burn Rate",
+    "aliases": ["burn rate", "cash burn"],
+    "category": "Finance & Startups",
+    "meaning": "The pace at which a company spends its cash reserves before becoming profitable.",
+    "example": "With a $100k monthly burn rate and $1.2M in the bank, they have 12 months of runway."
+  },
+  {
+    "term": "Runway",
+    "aliases": ["runway", "cash runway"],
+    "category": "Finance & Startups",
+    "meaning": "How many months a startup can keep operating before it runs out of money.",
+    "example": "Cutting cloud costs extended their runway from 8 months to 14 months."
+  },
+  {
+    "term": "Unit Economics",
+    "aliases": ["unit economics"],
+    "category": "Finance & Startups",
+    "meaning": "The direct revenues and costs associated with a single customer or single unit sold.",
+    "example": "If it costs $50 to acquire a customer who only pays $30, the unit economics don't work."
+  },
+  {
+    "term": "EBITDA",
+    "aliases": ["ebitda"],
+    "category": "Finance & Startups",
+    "meaning": "Earnings Before Interest, Taxes, Depreciation, and Amortization—a common measure of core operating profit.",
+    "example": "Investors look at EBITDA to compare profitability across companies with different tax or debt structures."
+  },
+  {
+    "term": "Liquidity",
+    "aliases": ["liquidity", "illiquid", "liquid"],
+    "category": "Finance & Startups",
+    "meaning": "How quickly and easily an asset can be converted into cash without losing value.",
+    "example": "Public stocks have high liquidity, while real estate or private startup shares are illiquid."
+  },
+  {
+    "term": "Arbitrage",
+    "aliases": ["arbitrage"],
+    "category": "Finance & Startups",
+    "meaning": "Profiting from price differences of the same asset across two different markets, or exploiting an overlooked advantage.",
+    "example": "Buying a currency cheaper on one exchange and selling it higher on another is arbitrage."
+  },
+  {
+    "term": "Hedging",
+    "aliases": ["hedging", "hedge", "hedged"],
+    "category": "Finance & Startups",
+    "meaning": "Making an investment or strategy specifically to reduce the risk of adverse price movements.",
+    "example": "Airlines hedge fuel costs by locking in oil prices ahead of time."
+  },
+  {
+    "term": "Quantitative Easing",
+    "aliases": ["quantitative easing", "qe"],
+    "category": "Finance & Startups",
+    "meaning": "A central bank policy of buying financial assets to inject money into the economy and lower interest rates.",
+    "example": "During recessions, central banks often use quantitative easing to stimulate lending."
+  },
+  {
+    "term": "Stagflation",
+    "aliases": ["stagflation"],
+    "category": "Finance & Startups",
+    "meaning": "A tough economic state combining slow growth, high unemployment, and rising inflation at the same time.",
+    "example": "The 1970s oil shock triggered stagflation in several economies."
+  },
+  {
+    "term": "Asymmetric Risk",
+    "aliases": ["asymmetric risk", "asymmetric upside", "asymmetry"],
+    "category": "Finance & Startups",
+    "meaning": "A bet where the potential upside is vastly larger than the potential downside.",
+    "example": "Angel investing has asymmetric risk: you can only lose 1x your money, but you can make 100x."
+  },
+  {
+    "term": "Competitive Moat",
+    "aliases": ["moat", "economic moat", "competitive moat"],
+    "category": "Finance & Startups",
+    "meaning": "A durable advantage that protects a business from competitors copying it and stealing market share.",
+    "example": "Network effects and switching costs give a platform a strong moat."
+  },
+  {
+    "term": "Product-Market Fit",
+    "aliases": ["product-market fit", "product market fit", "pmf"],
+    "category": "Finance & Startups",
+    "meaning": "The point where a product strongly satisfies real market demand and customers actively pull it from you.",
+    "example": "Once they hit product-market fit, organic word-of-mouth drove 80% of signups."
+  },
+  {
+    "term": "Churn",
+    "aliases": ["churn", "churn rate"],
+    "category": "Finance & Startups",
+    "meaning": "The percentage of customers or subscribers who cancel or stop using a service over a given period.",
+    "example": "Lowering monthly churn from 5% to 2% dramatically boosts long-term revenue."
+  },
+  {
+    "term": "CAC",
+    "aliases": ["cac", "customer acquisition cost"],
+    "category": "Finance & Startups",
+    "meaning": "Customer Acquisition Cost—the total sales and marketing cost required to win one new paying customer.",
+    "example": "If your ad spend is $1,000 and you get 10 customers, your CAC is $100."
+  },
+  {
+    "term": "LTV",
+    "aliases": ["ltv", "lifetime value", "clv"],
+    "category": "Finance & Startups",
+    "meaning": "Lifetime Value—the total net revenue a business expects to earn from a single customer over their entire relationship.",
+    "example": "Healthy SaaS companies aim for an LTV at least 3x higher than their CAC."
+  },
+  {
+    "term": "Bootstrapping",
+    "aliases": ["bootstrapping", "bootstrapped", "bootstrap"],
+    "category": "Finance & Startups",
+    "meaning": "Building and growing a company using personal savings and customer revenue without outside investor money.",
+    "example": "By bootstrapping, the founders kept 100% ownership of the business."
+  },
+  {
+    "term": "Dilution",
+    "aliases": ["dilution", "diluted"],
+    "category": "Finance & Startups",
+    "meaning": "The reduction in existing shareholders' ownership percentage when a company issues new shares.",
+    "example": "Each new funding round causes some dilution for early founders and employees."
+  },
+  {
+    "term": "IPO",
+    "aliases": ["ipo", "initial public offering"],
+    "category": "Finance & Startups",
+    "meaning": "Initial Public Offering—when a private company sells shares to the public on a stock exchange for the first time.",
+    "example": "Early employees could finally sell their stock after the company's IPO."
+  },
+  {
+    "term": "Network Effect",
+    "aliases": ["network effect", "network effects"],
+    "category": "Finance & Startups",
+    "meaning": "When a product or service becomes more valuable to every user as more people join and use it.",
+    "example": "Messaging apps and marketplaces benefit hugely from network effects."
+  },
+  {
+    "term": "Compounding",
+    "aliases": ["compounding", "compound interest"],
+    "category": "Finance & Startups",
+    "meaning": "Exponential growth where gains themselves begin generating additional gains over time.",
+    "example": "Small daily improvements or reinvested returns grow dramatically through compounding."
+  },
+  {
+    "term": "Epigenetics",
+    "aliases": ["epigenetics", "epigenetic"],
+    "category": "Science & Health",
+    "meaning": "Changes in how genes are turned on or off without altering the underlying DNA sequence itself.",
+    "example": "Diet, stress, and sleep can leave epigenetic marks that affect gene expression."
+  },
+  {
+    "term": "CRISPR",
+    "aliases": ["crispr", "crispr-cas9"],
+    "category": "Science & Health",
+    "meaning": "A precise gene-editing technology that allows scientists to cut and modify DNA at targeted locations.",
+    "example": "Researchers are using CRISPR to develop treatments for genetic blood disorders."
+  },
+  {
+    "term": "Neuroplasticity",
+    "aliases": ["neuroplasticity", "brain plasticity"],
+    "category": "Science & Health",
+    "meaning": "The brain's ability to reorganize itself by forming new neural connections throughout life.",
+    "example": "Learning a musical instrument stimulates neuroplasticity even in adulthood."
+  },
+  {
+    "term": "Dopamine",
+    "aliases": ["dopamine", "dopaminergic"],
+    "category": "Science & Health",
+    "meaning": "A neurotransmitter involved in motivation, reward anticipation, focus, and movement.",
+    "example": "Scrolling social media triggers quick dopamine spikes tied to novelty."
+  },
+  {
+    "term": "Cortisol",
+    "aliases": ["cortisol"],
+    "category": "Science & Health",
+    "meaning": "The body's primary stress hormone, which raises alertness and blood sugar in response to perceived threats.",
+    "example": "Chronically elevated cortisol can disrupt sleep and immune function."
+  },
+  {
+    "term": "Circadian Rhythm",
+    "aliases": ["circadian rhythm", "circadian"],
+    "category": "Science & Health",
+    "meaning": "The body's internal 24-hour biological clock regulating sleep, alertness, hormones, and metabolism.",
+    "example": "Morning sunlight helps anchor your circadian rhythm."
+  },
+  {
+    "term": "Autophagy",
+    "aliases": ["autophagy"],
+    "category": "Science & Health",
+    "meaning": "The cellular recycling process where cells break down and reuse damaged proteins and components.",
+    "example": "Exercise and fasting are studied for their role in stimulating autophagy."
+  },
+  {
+    "term": "Homeostasis",
+    "aliases": ["homeostasis"],
+    "category": "Science & Health",
+    "meaning": "A living system's tendency to maintain stable internal conditions (like temperature or pH) despite external changes.",
+    "example": "Sweating when hot is part of your body's homeostasis."
+  },
+  {
+    "term": "Microbiome",
+    "aliases": ["microbiome", "gut microbiome"],
+    "category": "Science & Health",
+    "meaning": "The trillions of bacteria, fungi, and microbes living in and on your body, especially in the gut.",
+    "example": "Fiber-rich foods support a diverse gut microbiome."
+  },
+  {
+    "term": "Placebo Effect",
+    "aliases": ["placebo", "placebo effect"],
+    "category": "Science & Health",
+    "meaning": "A real measurable improvement in symptoms caused by a person's belief in a treatment rather than an active ingredient.",
+    "example": "Clinical trials test drugs against a sugar pill to separate real effects from the placebo effect."
+  },
+  {
+    "term": "Double-Blind Study",
+    "aliases": ["double-blind", "double blind"],
+    "category": "Science & Health",
+    "meaning": "An experiment where neither the participants nor the researchers know who received the real treatment vs. placebo.",
+    "example": "Double-blind randomized trials are the gold standard for medical evidence."
+  },
+  {
+    "term": "Peer Review",
+    "aliases": ["peer review", "peer-reviewed"],
+    "category": "Science & Health",
+    "meaning": "Evaluation of scientific work by independent experts in the same field before publication.",
+    "example": "Preprints haven't gone through formal peer review yet."
+  },
+  {
+    "term": "Entropy",
+    "aliases": ["entropy"],
+    "category": "Science & Health",
+    "meaning": "A measure of disorder or randomness in a system; in physics, disorder naturally increases over time without energy input.",
+    "example": "A messy room doesn't clean itself because of entropy."
+  },
+  {
+    "term": "Telomere",
+    "aliases": ["telomere", "telomeres"],
+    "category": "Science & Health",
+    "meaning": "Protective caps at the ends of chromosomes that shorten as cells divide, linked to cellular aging.",
+    "example": "Scientists study telomere length as one marker of biological aging."
+  },
+  {
+    "term": "Cognitive Dissonance",
+    "aliases": ["cognitive dissonance"],
+    "category": "Philosophy & Psychology",
+    "meaning": "Mental discomfort experienced when holding two conflicting beliefs, values, or actions at the same time.",
+    "example": "Feeling uneasy when you value health but skip workouts is cognitive dissonance."
+  },
+  {
+    "term": "Confirmation Bias",
+    "aliases": ["confirmation bias"],
+    "category": "Philosophy & Psychology",
+    "meaning": "The tendency to search for, interpret, and remember information in a way that confirms what you already believe.",
+    "example": "Only reading news sources you already agree with reinforces confirmation bias."
+  },
+  {
+    "term": "Dunning-Kruger Effect",
+    "aliases": ["dunning-kruger", "dunning kruger"],
+    "category": "Philosophy & Psychology",
+    "meaning": "A cognitive bias where people with low ability at a task overestimate their skill, while experts may underestimate theirs.",
+    "example": "Beginners often feel most confident early on due to the Dunning-Kruger effect."
+  },
+  {
+    "term": "Sunk Cost Fallacy",
+    "aliases": ["sunk cost", "sunk cost fallacy"],
+    "category": "Philosophy & Psychology",
+    "meaning": "Continuing a failing endeavor simply because you have already invested time, money, or effort into it.",
+    "example": "Watching a bad movie to the end just because you bought the ticket is the sunk cost fallacy."
+  },
+  {
+    "term": "First Principles",
+    "aliases": ["first principles", "first-principles"],
+    "category": "Philosophy & Psychology",
+    "meaning": "Breaking a problem down to its most fundamental, undeniable truths and reasoning up from there, rather than copying conventions.",
+    "example": "Instead of accepting battery prices, they priced the raw materials from first principles."
+  },
+  {
+    "term": "Occam's Razor",
+    "aliases": ["occam's razor", "occams razor"],
+    "category": "Philosophy & Psychology",
+    "meaning": "A problem-solving principle stating that the simplest explanation with the fewest assumptions is usually the right one.",
+    "example": "Before assuming a conspiracy, Occam's razor suggests checking if it was just a simple mistake."
+  },
+  {
+    "term": "Strawman Fallacy",
+    "aliases": ["strawman", "straw man"],
+    "category": "Philosophy & Psychology",
+    "meaning": "Misrepresenting or exaggerating someone's argument to make it easier to attack.",
+    "example": "Saying 'So you hate all technology!' when someone critiques social media is a strawman."
+  },
+  {
+    "term": "Ad Hominem",
+    "aliases": ["ad hominem"],
+    "category": "Philosophy & Psychology",
+    "meaning": "Attacking the person making an argument rather than addressing the argument itself.",
+    "example": "Insulting a speaker's background instead of refuting their data is an ad hominem."
+  },
+  {
+    "term": "Stoicism",
+    "aliases": ["stoicism", "stoic"],
+    "category": "Philosophy & Psychology",
+    "meaning": "An ancient philosophy focused on virtue, emotional resilience, and distinguishing what you can control from what you cannot.",
+    "example": "Marcus Aurelius's Meditations is a classic text on Stoicism."
+  },
+  {
+    "term": "Epistemology",
+    "aliases": ["epistemology", "epistemological", "epistemic"],
+    "category": "Philosophy & Psychology",
+    "meaning": "The branch of philosophy studying how we know what we know—the nature, limits, and validity of knowledge.",
+    "example": "Questioning how reliable eyewitness memory is falls under epistemology."
+  },
+  {
+    "term": "Paradigm Shift",
+    "aliases": ["paradigm shift", "paradigm"],
+    "category": "Philosophy & Psychology",
+    "meaning": "A fundamental change in the underlying assumptions, framework, or way of doing things in a field.",
+    "example": "Smartphones caused a paradigm shift in how people access the internet."
+  },
+  {
+    "term": "Heuristic",
+    "aliases": ["heuristic", "heuristics"],
+    "category": "Philosophy & Psychology",
+    "meaning": "A practical mental shortcut or rule of thumb that helps make quick decisions, though it isn't guaranteed to be optimal.",
+    "example": "'Buy the busiest restaurant' is a social proof heuristic."
+  },
+  {
+    "term": "Metacognition",
+    "aliases": ["metacognition", "metacognitive"],
+    "category": "Philosophy & Psychology",
+    "meaning": "Thinking about your own thinking—being aware of how you learn, reason, and make mistakes.",
+    "example": "Noticing that you're getting frustrated and biased mid-debate is metacognition."
+  },
+  {
+    "term": "Correlation vs. Causation",
+    "aliases": ["correlation", "causation", "correlation is not causation"],
+    "category": "Philosophy & Psychology",
+    "meaning": "Two things occurring together (correlation) does not automatically mean one causes the other (causation).",
+    "example": "Ice cream sales and sunburns both rise in summer, but heat—not ice cream—causes sunburns."
+  },
+  {
+    "term": "Imposter Syndrome",
+    "aliases": ["imposter syndrome", "impostor syndrome"],
+    "category": "Philosophy & Psychology",
+    "meaning": "Persistent self-doubt and fear of being exposed as a fraud despite clear evidence of competence.",
+    "example": "Even senior engineers sometimes experience imposter syndrome when starting a new role."
+  },
+  {
+    "term": "Geopolitics",
+    "aliases": ["geopolitics", "geopolitical"],
+    "category": "Economics & Law",
+    "meaning": "How geography, resources, trade routes, and borders shape international politics and power.",
+    "example": "Semiconductor supply chains are now a central issue in global geopolitics."
+  },
+  {
+    "term": "Sovereignty",
+    "aliases": ["sovereignty", "sovereign"],
+    "category": "Economics & Law",
+    "meaning": "Supreme authority of a state or nation to govern itself without outside interference.",
+    "example": "Data sovereignty laws require citizens' data to be stored within national borders."
+  },
+  {
+    "term": "Tariff",
+    "aliases": ["tariff", "tariffs"],
+    "category": "Economics & Law",
+    "meaning": "A tax imposed by a government on imported (or occasionally exported) goods.",
+    "example": "Higher tariffs on imported steel raise prices for domestic manufacturers."
+  },
+  {
+    "term": "Antitrust",
+    "aliases": ["antitrust", "anti-trust"],
+    "category": "Economics & Law",
+    "meaning": "Laws and regulations designed to promote fair competition and prevent monopolies.",
+    "example": "Regulators filed an antitrust lawsuit arguing the merger would eliminate competition."
+  },
+  {
+    "term": "Fiduciary",
+    "aliases": ["fiduciary", "fiduciary duty"],
+    "category": "Economics & Law",
+    "meaning": "A legal and ethical obligation to act strictly in another person's best financial or legal interest.",
+    "example": "A board director has a fiduciary duty to shareholders."
+  },
+  {
+    "term": "Due Diligence",
+    "aliases": ["due diligence"],
+    "category": "Economics & Law",
+    "meaning": "A thorough investigation and audit of a business, investment, or claim before signing a deal.",
+    "example": "Before acquiring the company, lawyers spent weeks on due diligence."
+  },
+  {
+    "term": "Precedent",
+    "aliases": ["precedent", "legal precedent"],
+    "category": "Economics & Law",
+    "meaning": "An earlier court decision or event used as a rule or guide for deciding similar future cases.",
+    "example": "That ruling set a major precedent for AI copyright law."
+  },
+  {
+    "term": "Intellectual Property",
+    "aliases": ["intellectual property", "ip"],
+    "category": "Economics & Law",
+    "meaning": "Legal rights protecting creations of the mind, such as patents, copyrights, trademarks, and trade secrets.",
+    "example": "Licensing their intellectual property generates steady royalties."
+  },
+  {
+    "term": "Arbitration",
+    "aliases": ["arbitration"],
+    "category": "Economics & Law",
+    "meaning": "A private method of resolving legal disputes outside of court using a neutral third-party arbitrator.",
+    "example": "Many employment contracts require binding arbitration instead of a jury trial."
+  },
+  {
+    "term": "GDP",
+    "aliases": ["gdp", "gross domestic product"],
+    "category": "Economics & Law",
+    "meaning": "Gross Domestic Product—the total monetary value of all final goods and services produced within a country in a period.",
+    "example": "Two consecutive quarters of shrinking GDP is often discussed as a recession signal."
+  },
+  {
+    "term": "Zero-Sum Game",
+    "aliases": ["zero-sum", "zero sum", "zero-sum game"],
+    "category": "Philosophy & Psychology",
+    "meaning": "A situation where one person's gain is exactly balanced by another person's loss, so total value doesn't grow.",
+    "example": "Poker is a zero-sum game, whereas trade and innovation can create positive-sum value."
+  },
+  {
+    "term": "Flywheel",
+    "aliases": ["flywheel", "flywheel effect"],
+    "category": "Finance & Startups",
+    "meaning": "A self-reinforcing loop where each part of a business feeds momentum into the next.",
+    "example": "More sellers attract more buyers, which attracts even more sellers—a classic marketplace flywheel."
+  },
+  {
+    "term": "Bottleneck",
+    "aliases": ["bottleneck", "bottlenecks"],
+    "category": "Tech & Engineering",
+    "meaning": "The single slowest stage or constraint that limits the speed or capacity of an entire system.",
+    "example": "GPU memory bandwidth, not CPU speed, was the bottleneck in training."
+  },
+  {
+    "term": "Scalability",
+    "aliases": ["scalability", "scalable"],
+    "category": "Tech & Engineering",
+    "meaning": "A system's ability to handle growing amounts of work or users smoothly without breaking down.",
+    "example": "Stateless servers improve scalability because you can add more instances easily."
+  },
+  {
+    "term": "Deterministic",
+    "aliases": ["deterministic", "non-deterministic", "nondeterministic"],
+    "category": "Tech & Engineering",
+    "meaning": "Always producing the exact same output given the same input, with no randomness.",
+    "example": "Traditional code is deterministic, while LLMs are probabilistic and can vary their wording."
+  },
+  {
+    "term": "Black Box",
+    "aliases": ["black box"],
+    "category": "AI & ML",
+    "meaning": "A system whose inputs and outputs are visible, but whose internal workings are hidden or hard to interpret.",
+    "example": "Deep neural networks are often criticized as black boxes when explaining medical decisions."
+  },
+  {
+    "term": "Benchmark",
+    "aliases": ["benchmark", "benchmarks", "benchmarking"],
+    "category": "Tech & Engineering",
+    "meaning": "A standardized test or reference point used to measure and compare performance.",
+    "example": "The new chip beat every competitor on the coding benchmark."
+  },
+  {
+    "term": "Open Weights",
+    "aliases": ["open weights", "open-weights"],
+    "category": "AI & ML",
+    "meaning": "AI models whose trained numerical parameters are publicly downloadable, even if training data isn't.",
+    "example": "Open-weights models let developers host AI on their own servers."
+  },
+  {
+    "term": "Alignment",
+    "aliases": ["ai alignment", "alignment"],
+    "category": "AI & ML",
+    "meaning": "Ensuring an AI system's goals, behavior, and outputs match human values and intentions.",
+    "example": "AI safety researchers work on alignment so powerful models stay helpful and controllable."
+  },
+  {
+    "term": "Singularity",
+    "aliases": ["singularity", "technological singularity"],
+    "category": "AI & ML",
+    "meaning": "A hypothetical future point where technological growth—especially AI—becomes uncontrollable and irreversible.",
+    "example": "Sci-fi podcasts often debate whether recursive self-improvement leads to a singularity."
+  },
+  {
+    "term": "Ubiquitous",
+    "aliases": ["ubiquitous", "ubiquity"],
+    "category": "General Vocabulary",
+    "meaning": "Present, appearing, or found everywhere at the same time.",
+    "example": "Smartphones have become ubiquitous in modern daily life."
+  },
+  {
+    "term": "Nuance",
+    "aliases": ["nuance", "nuanced", "nuances"],
+    "category": "General Vocabulary",
+    "meaning": "A subtle difference or shade of meaning, expression, or opinion that makes a topic less black-and-white.",
+    "example": "The debate lacked nuance because both sides ignored the middle ground."
+  },
+  {
+    "term": "Dichotomy",
+    "aliases": ["dichotomy", "false dichotomy"],
+    "category": "Philosophy & Psychology",
+    "meaning": "A sharp division or contrast between two things that are presented as completely opposite or mutually exclusive.",
+    "example": "Choosing between profit and ethics is often a false dichotomy."
+  },
+  {
+    "term": "Pragmatic",
+    "aliases": ["pragmatic", "pragmatism"],
+    "category": "General Vocabulary",
+    "meaning": "Dealing with things sensibly and realistically in a way that focuses on practical results rather than pure theory.",
+    "example": "They took a pragmatic approach and shipped a simpler version first."
+  },
+  {
+    "term": "Incentivize",
+    "aliases": ["incentivize", "incentivized", "incentive", "incentives"],
+    "category": "Economics & Law",
+    "meaning": "To motivate or encourage someone to act a certain way by offering a reward or benefit.",
+    "example": "Commission pay incentivizes salespeople to close deals quickly."
+  },
+  {
+    "term": "Extrapolate",
+    "aliases": ["extrapolate", "extrapolating", "extrapolation"],
+    "category": "Science & Health",
+    "meaning": "To estimate or predict a future trend or unknown value by extending known data patterns.",
+    "example": "If you extrapolate current AI growth rates five years out, compute demand skyrockets."
+  },
+  {
+    "term": "Exponential",
+    "aliases": ["exponential", "exponentially"],
+    "category": "Science & Health",
+    "meaning": "Growing or increasing at a rapidly accelerating rate where the growth itself keeps multiplying.",
+    "example": "Viral sharing creates exponential user growth."
+  },
+  {
+    "term": "Mitigate",
+    "aliases": ["mitigate", "mitigating", "mitigation"],
+    "category": "General Vocabulary",
+    "meaning": "To make something less severe, harmful, or painful.",
+    "example": "Diversifying your investments helps mitigate market risk."
+  },
+  {
+    "term": "Proliferate",
+    "aliases": ["proliferate", "proliferation", "proliferating"],
+    "category": "General Vocabulary",
+    "meaning": "To increase or spread rapidly in numbers or varieties.",
+    "example": "AI video tools have proliferated across social media."
+  },
+  {
+    "term": "Unprecedented",
+    "aliases": ["unprecedented"],
+    "category": "General Vocabulary",
+    "meaning": "Never done, experienced, or known before.",
+    "example": "Remote work grew at an unprecedented pace in 2020."
+  },
+  {
+    "term": "Empirical",
+    "aliases": ["empirical", "empirically"],
+    "category": "Science & Health",
+    "meaning": "Based on observation, experiments, and real-world data rather than pure theory or guesswork.",
+    "example": "We need empirical evidence, not just a good story."
+  },
+  {
+    "term": "Anecdotal",
+    "aliases": ["anecdotal", "anecdote", "anecdotes"],
+    "category": "Science & Health",
+    "meaning": "Based on personal stories or isolated examples rather than systematic scientific data.",
+    "example": "His claim was anecdotal—one friend's experience doesn't prove a trend."
+  },
+  {
+    "term": "Consensus",
+    "aliases": ["consensus"],
+    "category": "General Vocabulary",
+    "meaning": "General agreement among a group of people or experts.",
+    "example": "There is broad scientific consensus on how vaccines train the immune system."
+  },
+  {
+    "term": "Trajectory",
+    "aliases": ["trajectory"],
+    "category": "General Vocabulary",
+    "meaning": "The path, direction, or progression something follows over time.",
+    "example": "That single internship changed the trajectory of her career."
+  },
+  {
+    "term": "Catalyst",
+    "aliases": ["catalyst"],
+    "category": "General Vocabulary",
+    "meaning": "A person, event, or factor that speeds up a major change or reaction.",
+    "example": "Lower battery costs acted as a catalyst for electric vehicles."
+  },
+  {
+    "term": "Synthesis",
+    "aliases": ["synthesis", "synthesize", "synthesizing"],
+    "category": "General Vocabulary",
+    "meaning": "Combining separate ideas, elements, or facts into a single coherent whole.",
+    "example": "A great podcast host excels at synthesis across different guests."
+  },
+  {
+    "term": "Resilience",
+    "aliases": ["resilience", "resilient"],
+    "category": "General Vocabulary",
+    "meaning": "The capacity to recover quickly from difficulties, setbacks, or stress.",
+    "example": "Supply chain resilience became a top priority after global disruptions."
+  },
+  {
+    "term": "Existential",
+    "aliases": ["existential", "existential risk"],
+    "category": "Philosophy & Psychology",
+    "meaning": "Relating to human existence or survival—often describing a threat that could end an entire system or species.",
+    "example": "Losing their biggest customer was an existential threat to the startup."
+  },
+  {
+    "term": "Autonomous",
+    "aliases": ["autonomous", "autonomy"],
+    "category": "Tech & Engineering",
+    "meaning": "Having the freedom or capability to act independently without constant human control.",
+    "example": "Autonomous drones can navigate obstacles on their own."
+  },
+  {
+    "term": "Leverage",
+    "aliases": ["leverage", "leveraging"],
+    "category": "Finance & Startups",
+    "meaning": "Using an existing advantage, tool, or borrowed capital to multiply your impact or returns.",
+    "example": "Software gives one creator massive leverage to reach millions."
+  },
+  {
+    "term": "Volatility",
+    "aliases": ["volatility", "volatile"],
+    "category": "Finance & Startups",
+    "meaning": "How rapidly and unpredictably prices or conditions swing up and down.",
+    "example": "Crypto markets are known for high volatility."
+  },
+  {
+    "term": "Inflation",
+    "aliases": ["inflation", "inflationary"],
+    "category": "Economics & Law",
+    "meaning": "A general rise in prices across an economy, meaning each dollar buys less over time.",
+    "example": "High inflation erodes the purchasing power of cash savings."
+  },
+  {
+    "term": "Recession",
+    "aliases": ["recession", "recessionary"],
+    "category": "Economics & Law",
+    "meaning": "A significant, widespread decline in economic activity lasting more than a few months.",
+    "example": "Companies often freeze hiring during a recession."
+  },
+  {
+    "term": "Monopoly",
+    "aliases": ["monopoly", "monopolies", "monopolistic"],
+    "category": "Economics & Law",
+    "meaning": "Exclusive control of a market or service by a single company with no real competition.",
+    "example": "Regulators step in when a monopoly uses its power to block rivals."
+  },
+  {
+    "term": "Algorithm",
+    "aliases": ["algorithm", "algorithms", "algorithmic"],
+    "category": "Tech & Engineering",
+    "meaning": "A step-by-step set of rules or instructions a computer follows to solve a problem or rank content.",
+    "example": "YouTube's recommendation algorithm decides which videos appear on your home feed."
+  },
+  {
+    "term": "Bandwidth",
+    "aliases": ["bandwidth"],
+    "category": "Tech & Engineering",
+    "meaning": "The maximum amount of data a connection can carry—or colloquially, a person's mental capacity and available time.",
+    "example": "I don't have the bandwidth to take on another project this week."
+  },
+  {
+    "term": "Paradox",
+    "aliases": ["paradox", "paradoxical"],
+    "category": "Philosophy & Psychology",
+    "meaning": "A statement or situation that seems contradictory or absurd at first, yet turns out to be true.",
+    "example": "The paradox of choice: having too many options can make people less happy."
+  },
+  {
+    "term": "Dogma",
+    "aliases": ["dogma", "dogmatic"],
+    "category": "Philosophy & Psychology",
+    "meaning": "A principle or set of beliefs laid down as unquestionably true, without room for evidence or debate.",
+    "example": "Great scientists question dogma when new data contradicts it."
+  },
+  {
+    "term": "Serotonin",
+    "aliases": ["serotonin"],
+    "category": "Science & Health",
+    "meaning": "A chemical messenger (neurotransmitter) involved in regulating mood, sleep, appetite, and emotional stability.",
+    "example": "Sunlight and exercise naturally support healthy serotonin levels."
+  },
+  {
+    "term": "Longevity",
+    "aliases": ["longevity"],
+    "category": "Science & Health",
+    "meaning": "Long life—often used in health podcasts to mean extending both lifespan and healthy years (healthspan).",
+    "example": "Strength training and good sleep are foundational habits for longevity."
+  },
+  {
+    "term": "Cognitive",
+    "aliases": ["cognitive", "cognition"],
+    "category": "Philosophy & Psychology",
+    "meaning": "Relating to mental processes like thinking, learning, memory, attention, and problem-solving.",
+    "example": "Lack of sleep quickly impairs cognitive performance."
+  },
+  {
+    "term": "Infrastructure",
+    "aliases": ["infrastructure"],
+    "category": "Tech & Engineering",
+    "meaning": "The underlying physical or digital systems (servers, networks, roads, power grids) needed for everything else to run.",
+    "example": "Data centers and power grids are the core infrastructure behind AI."
+  },
+  {
+    "term": "Ecosystem",
+    "aliases": ["ecosystem"],
+    "category": "Tech & Engineering",
+    "meaning": "An interconnected network of products, developers, users, or organisms that depend on and reinforce each other.",
+    "example": "Apple's device ecosystem makes switching to another brand harder."
+  }
+]
+

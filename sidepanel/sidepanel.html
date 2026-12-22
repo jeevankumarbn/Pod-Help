@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pod Help</title>
+  <link rel="stylesheet" href="sidepanel.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="brand">
+        <div class="brand-logo" aria-hidden="true">P</div>
+        <div>
+          <h1 class="brand-title">Pod Help</h1>
+          <p class="brand-subtitle">Podcast Terminology Assistant</p>
+        </div>
+      </div>
+      <button id="toggleListenBtn" class="btn btn-primary" type="button">
+        <span class="pulse-dot" id="pulseDot"></span>
+        <span id="toggleListenLabel">Start Listening</span>
+      </button>
+    </header>
+
+    <section class="status-bar" aria-live="polite">
+      <div class="status-row">
+        <span id="statusBadge" class="status-badge status-idle">Idle</span>
+        <button id="micToggleBtn" class="btn-chip" type="button" title="Use microphone speech recognition if YouTube captions are unavailable">
+          Mic Mode: Off
+        </button>
+      </div>
+      <p id="videoTitleText" class="video-title">Open a YouTube podcast to begin</p>
+    </section>
+
+    <nav class="tabs" role="tablist">
+      <button class="tab active" id="tabHearingBtn" role="tab" aria-selected="true" type="button">
+        Hearing <span id="hearingCountBadge" class="count-pill">0</span>
+      </button>
+      <button class="tab" id="tabTranslateBtn" role="tab" aria-selected="false" type="button">
+        Translate → EN <span id="translateCountBadge" class="count-pill">0</span>
+      </button>
+      <button class="tab" id="tabMeaningBtn" role="tab" aria-selected="false" type="button">
+        Word &amp; Meaning <span id="meaningCountBadge" class="count-pill">0</span>
+      </button>
+    </nav>
+
+    <main class="content">
+      <!-- TAB 1: REAL-TIME HEARING -->
+      <section id="hearingView" class="view active">
+        <div class="view-toolbar">
+          <span class="toolbar-hint">Live spoken words (highlighted terms are clickable)</span>
+          <button id="clearHearingBtn" class="btn-link" type="button">Clear</button>
+        </div>
+
+        <div id="hearingFeed" class="hearing-feed"></div>
+        <div id="hearingEmpty" class="empty-state">
+          <p class="empty-title">Waiting to hear the podcast...</p>
+          <p class="empty-desc">
+            Play any YouTube video and click <strong>Start Listening</strong>. Real-time spoken words will stream here, and heavy terminology will be highlighted automatically.
+          </p>
+        </div>
+      </section>
+
+      <!-- TAB 2: TRANSLATE TO ENGLISH -->
+      <section id="translateView" class="view">
+        <div class="view-toolbar">
+          <span class="toolbar-hint">Native language → English (hard terms auto-added)</span>
+          <button id="clearTranslateBtn" class="btn-link" type="button">Clear</button>
+        </div>
+
+        <div class="translate-controls">
+          <label class="control-label" for="sourceLangSelect">Video Language:</label>
+          <select id="sourceLangSelect" class="select-input" aria-label="Source language">
+            <option value="auto">Auto-Detect Language</option>
+            <option value="hi">Hindi (हिन्दी)</option>
+            <option value="es">Spanish (Español)</option>
+            <option value="fr">French (Français)</option>
+            <option value="de">German (Deutsch)</option>
+            <option value="ja">Japanese (日本語)</option>
+            <option value="ko">Korean (한국어)</option>
+            <option value="ar">Arabic (العربية)</option>
+            <option value="pt">Portuguese (Português)</option>
+            <option value="ru">Russian (Русский)</option>
+            <option value="zh-CN">Chinese (中文)</option>
+            <option value="ta">Tamil (தமிழ்)</option>
+            <option value="te">Telugu (తెలుగు)</option>
+            <option value="bn">Bengali (বাংলা)</option>
+            <option value="it">Italian (Italiano)</option>
+          </select>
+        </div>
+
+        <div id="translateFeed" class="hearing-feed"></div>
+        <div id="translateEmpty" class="empty-state">
+          <p class="empty-title">No translations yet</p>
+          <p class="empty-desc">
+            Play any non-English YouTube video and click <strong>Start Listening</strong>. Native speech will be translated to English here, and any hard terms will automatically appear in <strong>Word &amp; Meaning</strong>.
+          </p>
+        </div>
+      </section>
+
+      <!-- TAB 3: WORD & MEANING -->
+      <section id="meaningView" class="view">
+        <div class="view-toolbar">
+          <span class="toolbar-hint">Detected terms &amp; full local dictionary</span>
+          <div class="toolbar-actions">
+            <button id="showAddTermBtn" class="btn-link-accent" type="button">+ Add Term</button>
+            <button id="clearDetectedBtn" class="btn-link" type="button">Clear</button>
+          </div>
+        </div>
+
+        <form id="addTermForm" class="add-term-form hidden">
+          <h2 class="form-title">Add Custom Term to Dictionary</h2>
+          <input id="newTermInput" class="input" type="text" placeholder="Term (e.g. Zero-Knowledge Proof)" required />
+          <input id="newCategoryInput" class="input" type="text" placeholder="Category (e.g. Tech & Engineering)" value="Custom" required />
+          <textarea id="newMeaningInput" class="input textarea" placeholder="Clear meaning..." rows="2" required></textarea>
+          <input id="newExampleInput" class="input" type="text" placeholder="Short example (optional)" />
+          <div class="form-buttons">
+            <button id="cancelAddTermBtn" class="btn-secondary" type="button">Cancel</button>
+            <button class="btn btn-primary" type="submit">Save Term</button>
+          </div>
+        </form>
+
+        <div class="dict-controls">
+          <input
+            id="dictSearchInput"
+            class="search-input"
+            type="search"
+            placeholder="Search detected words or full dictionary..."
+            autocomplete="off"
+          />
+          <select id="categoryFilter" class="select-input" aria-label="Filter by category">
+            <option value="DETECTED">Detected in Podcast (0)</option>
+            <option value="ALL">All Dictionary Terms</option>
+          </select>
+        </div>
+
+        <div id="meaningList" class="card-list"></div>
+        <div id="meaningEmpty" class="empty-state hidden">
+          <p class="empty-title">No words detected yet</p>
+          <p class="empty-desc">
+            Start listening on a YouTube podcast, or switch the filter above to <strong>All Dictionary Terms</strong> to browse all saved meanings.
+          </p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="sidepanel.js"></script>
+</body>
+</html>
